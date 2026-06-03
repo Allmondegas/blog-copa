@@ -1,0 +1,258 @@
+/* reset básico para limpar as margens do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* menu de navegação */
+header {
+    background-color: #0b2545;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+header ul {
+    display: flex;
+    list-style: none;
+}
+
+header ul li {
+    margin-left: 20px;
+}
+
+header ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+header ul li a:hover, header ul li a.active {
+    background-color: #134074;
+}
+
+/* título da página */
+.titulo-pagina {
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.titulo-pagina h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+/* banner superior com toque em verde/amarelo sutil */
+.brasil-header {
+    background-color: #006437; 
+    border-bottom: 5px solid #ffcc00; 
+}
+
+/* conteúdo principal */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+/* estrutura da linha do tempo */
+.timeline {
+    position: relative;
+    max-width: 900px; /* Aumentado para dar espaço confortável para as fotos */
+    margin: 0 auto;
+    padding: 20px 0;
+    text-align: left;
+}
+
+/* a linha central vertical */
+.timeline::after {
+    content: '';
+    position: absolute;
+    width: 4px;
+    background-color: #006437;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    margin-left: -2px;
+}
+
+/* itens da linha do tempo */
+.timeline-item {
+    padding: 20px 40px;
+    position: relative;
+    background-color: inherit;
+    width: 50%;
+    min-height: 190px; /* Evita que os blocos fiquem colados verticalmente */
+}
+
+/* alternando os lados (esquerda/direita) */
+.timeline-item:nth-child(odd) {
+    left: 0;
+}
+
+.timeline-item:nth-child(even) {
+    left: 50%;
+}
+
+/* detalhe visual: os anos em destaque */
+.timeline-ano {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #006437;
+    margin-bottom: 5px;
+}
+
+/* caixa com o texto da história */
+.timeline-conteudo {
+    padding: 20px;
+    background-color: #f4f5f7;
+    position: relative;
+    border-radius: 6px;
+    border-left: 5px solid #ffcc00; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.timeline-conteudo h3 {
+    color: #0b2545;
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+}
+
+.timeline-conteudo p {
+    font-size: 0.95rem;
+    color: #444;
+    line-height: 1.5;
+}
+
+/* POSICIONAMENTO DAS IMAGENS NO ESPAÇO VAZIO */
+.timeline-img {
+    position: absolute;
+    top: 55px; /* Alinha no topo do card do texto */
+    width: 280px; /* Tamanho para preencher perfeitamente o lado oposto */
+    height: 160px;
+    object-fit: cover; /* Recorta a imagem proporcionalmente sem esticar */
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    border: 3px solid #ffffff;
+    transition: transform 0.2s ease;
+}
+
+.timeline-img:hover {
+    transform: scale(1.05);
+}
+
+/* Quando o texto estiver na ESQUERDA, joga a foto correspondente para a DIREITA */
+.timeline-item:nth-child(odd) .timeline-img {
+    left: 100%;
+    margin-left: 40px;
+}
+
+/* Quando o texto estiver na DIREITA, joga a foto correspondente para a ESQUERDA */
+.timeline-item:nth-child(even) .timeline-img {
+    right: 100%;
+    margin-right: 40px;
+}
+
+/* divisor entre seções */
+.divisor {
+    border: 0;
+    height: 1px;
+    background: #ddd;
+    margin: 60px auto;
+    max-width: 80%;
+}
+
+/* seção: tabela de últimos campeões */
+.ultimos-campeoes {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.ultimos-campeoes h2 {
+    color: #0b2545;
+    margin-bottom: 10px;
+}
+
+.tabela-wrapper {
+    overflow-x: auto;
+    margin: 0 auto;
+    max-width: 850px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    border-radius: 8px;
+}
+
+.tabela-campeoes {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    text-align: left;
+}
+
+.tabela-campeoes th {
+    background-color: #0b2545;
+    color: white;
+    padding: 15px;
+    font-weight: bold;
+}
+
+.tabela-campeoes td {
+    padding: 14px 15px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #334155;
+    font-size: 0.95rem;
+}
+
+.tabela-campeoes tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+.tabela-campeoes tbody tr:hover {
+    background-color: #f1f5f9;
+}
+
+/* rodapé */
+footer {
+    background-color: #0b2545;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
+}
+
+/* responsividade para telas móveis */
+@media screen and (max-width: 768px) {
+    .timeline::after {
+        left: 31px;
+    }
+    
+    .timeline-item {
+        width: 100%;
+        padding-left: 70px;
+        padding-right: 25px;
+        min-height: auto;
+        margin-bottom: 30px;
+    }
+    
+    .timeline-item:nth-child(even) {
+        left: 0;
+    }
+
+    /* No celular, tira as imagens do lado e bota abaixo do texto */
+    .timeline-img {
+        position: relative;
+        top: 0;
+        left: 0 !important;
+        right: 0 !important;
+        margin: 15px 0 0 0 !important;
+        width: 100%;
+        max-width: 350px;
+    }
+}

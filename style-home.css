@@ -1,0 +1,220 @@
+/* reset básico para limpar as margens do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* cor de fundo personalizada para o restante do site (cinza azulado suave) */
+body {
+    background-color: #f8fafc;
+}
+
+/* menu de navegação */
+header {
+    background-color: #0b2545;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+header ul {
+    display: flex;
+    list-style: none;
+}
+
+header ul li {
+    margin-left: 20px;
+}
+
+header ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+header ul li a:hover, header ul li a.active {
+    background-color: #134074;
+}
+
+/* banner hero com a sua imagem local do computador */
+.hero {
+    background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('assets/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+/* conteúdo principal e cards */
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.container h2 {
+    margin-bottom: 30px;
+    color: #0b2545;
+}
+
+.sedes-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap; 
+    margin-bottom: 60px;
+}
+
+/* estrutura geral dos cards dos países */
+.card {
+    flex: 1;
+    min-width: 250px;
+    padding: 30px 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.card p {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* fundos personalizados dos países sedes */
+.card-canada {
+    background: linear-gradient(135deg, #ff1a1a, #b30000);
+    color: #ffffff;
+}
+.card-canada h3 {
+    color: #ffffff;
+    border-bottom: 2px solid #ffffff;
+    padding-bottom: 5px;
+}
+
+.card-usa {
+    background: linear-gradient(135deg, #0a254c, #cc142b);
+    color: #ffffff;
+}
+.card-usa h3 {
+    color: #ffffff;
+    border-bottom: 2px solid #ffffff;
+    padding-bottom: 5px;
+}
+
+.card-mexico {
+    background: linear-gradient(135deg, #006847, #ce1126);
+    color: #ffffff;
+}
+.card-mexico h3 {
+    color: #ffffff;
+    border-bottom: 2px solid #ffffff;
+    padding-bottom: 5px;
+}
+
+/* blocos de novidades e espaçamento entre parágrafos <p> */
+.novidade-bloco {
+    text-align: left;
+    max-width: 800px;
+    margin: 40px auto 20px auto;
+}
+
+.novidade-bloco h2 {
+    color: #0b2545;
+    margin-bottom: 15px;
+}
+
+.novidade-bloco p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #334155;
+    margin-bottom: 20px; 
+}
+
+/* design moderno e limpo para a tabela */
+.tabela-container {
+    max-width: 800px;
+    margin: 50px auto;
+    text-align: left;
+}
+
+.tabela-container h3 {
+    color: #0b2545;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+th, td {
+    padding: 16px 20px;
+    text-align: left;
+}
+
+th {
+    background-color: #0b2545;
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+
+td {
+    color: #475569;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 1rem;
+}
+
+tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+table tbody tr:hover {
+    background-color: #f1f5f9;
+    transition: background-color 0.2s ease;
+}
+
+table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* rodapé */
+footer {
+    background-color: #0b2545;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
+}
